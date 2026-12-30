@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "farcraft:abismo"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "farcraft:abismo"
+   }
+  ]
+ }
+}

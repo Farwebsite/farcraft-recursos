@@ -1,0 +1,29 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Farcraft objetos",
+  "description": "Objetos especiales de Farcraft",
+  "uuid": "f185358d-092a-5298-96d6-e12fa9f36538",
+  "version": [
+   1,
+   0,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   20,
+   0
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "3235c5d1-7a30-5e2f-93b9-79c2bd32c1b6",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  }
+ ]
+}

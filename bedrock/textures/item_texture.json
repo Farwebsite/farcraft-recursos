@@ -1,0 +1,42 @@
+{
+ "resource_pack_name": "farcraft",
+ "texture_name": "atlas.items",
+ "texture_data": {
+  "espada_escarcha": {
+   "textures": "textures/items/espada_escarcha"
+  },
+  "hacha_jarl": {
+   "textures": "textures/items/hacha_jarl"
+  },
+  "martillo_trueno": {
+   "textures": "textures/items/martillo_trueno"
+  },
+  "pico_brasa": {
+   "textures": "textures/items/pico_brasa"
+  },
+  "daga_sombria": {
+   "textures": "textures/items/daga_sombria"
+  },
+  "cuerno_guerra": {
+   "textures": "textures/items/cuerno_guerra"
+  },
+  "amuleto_dragon": {
+   "textures": "textures/items/amuleto_dragon"
+  },
+  "escudo_runico": {
+   "textures": "textures/items/escudo_runico"
+  },
+  "abismo_casco": {
+   "textures": "textures/items/abismo_casco"
+  },
+  "abismo_pechera": {
+   "textures": "textures/items/abismo_pechera"
+  },
+  "abismo_grebas": {
+   "textures": "textures/items/abismo_grebas"
+  },
+  "abismo_botas": {
+   "textures": "textures/items/abismo_botas"
+  }
+ }
+}

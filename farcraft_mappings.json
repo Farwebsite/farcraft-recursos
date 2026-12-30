@@ -1,0 +1,138 @@
+{
+ "format_version": "1",
+ "items": {
+  "minecraft:diamond_sword": [
+   {
+    "name": "espada_escarcha",
+    "display_name": "Espada de Escarcha",
+    "custom_model_data": 7701,
+    "icon": "espada_escarcha",
+    "allow_offhand": true,
+    "texture_size": 16,
+    "display_handheld": true
+   }
+  ],
+  "minecraft:netherite_axe": [
+   {
+    "name": "hacha_jarl",
+    "display_name": "Hacha del Jarl",
+    "custom_model_data": 7702,
+    "icon": "hacha_jarl",
+    "allow_offhand": true,
+    "texture_size": 16,
+    "display_handheld": true
+   }
+  ],
+  "minecraft:mace": [
+   {
+    "name": "martillo_trueno",
+    "display_name": "Martillo de Thor",
+    "custom_model_data": 7703,
+    "icon": "martillo_trueno",
+    "allow_offhand": true,
+    "texture_size": 16,
+    "display_handheld": true
+   }
+  ],
+  "minecraft:netherite_pickaxe": [
+   {
+    "name": "pico_brasa",
+    "display_name": "Pico de Brasa",
+    "custom_model_data": 7704,
+    "icon": "pico_brasa",
+    "allow_offhand": true,
+    "texture_size": 16,
+    "display_handheld": true
+   }
+  ],
+  "minecraft:iron_sword": [
+   {
+    "name": "daga_sombria",
+    "display_name": "Daga Sombría",
+    "custom_model_data": 7705,
+    "icon": "daga_sombria",
+    "allow_offhand": true,
+    "texture_size": 16,
+    "display_handheld": true
+   }
+  ],
+  "minecraft:goat_horn": [
+   {
+    "name": "cuerno_guerra",
+    "display_name": "Cuerno de Guerra",
+    "custom_model_data": 7706,
+    "icon": "cuerno_guerra",
+    "allow_offhand": true,
+    "texture_size": 16
+   }
+  ],
+  "minecraft:heart_of_the_sea": [
+   {
+    "name": "amuleto_dragon",
+    "display_name": "Amuleto del Dragón",
+    "custom_model_data": 7707,
+    "icon": "amuleto_dragon",
+    "allow_offhand": true,
+    "texture_size": 16
+   }
+  ],
+  "minecraft:shield": [
+   {
+    "name": "escudo_runico",
+    "display_name": "Escudo Rúnico",
+    "custom_model_data": 7708,
+    "icon": "escudo_runico",
+    "allow_offhand": true,
+    "texture_size": 16
+   }
+  ],
+  "minecraft:netherite_helmet": [
+   {
+    "name": "abismo_casco",
+    "display_name": "Yelmo del Abismo",
+    "custom_model_data": 7709,
+    "icon": "abismo_casco",
+    "allow_offhand": true,
+    "texture_size": 16,
+    "armor_type": "helmet",
+    "protection_value": 3
+   }
+  ],
+  "minecraft:netherite_chestplate": [
+   {
+    "name": "abismo_pechera",
+    "display_name": "Coraza del Abismo",
+    "custom_model_data": 7710,
+    "icon": "abismo_pechera",
+    "allow_offhand": true,
+    "texture_size": 16,
+    "armor_type": "chestplate",
+    "protection_value": 8
+   }
+  ],
+  "minecraft:netherite_leggings": [
+   {
+    "name": "abismo_grebas",
+    "display_name": "Grebas del Abismo",
+    "custom_model_data": 7711,
+    "icon": "abismo_grebas",
+    "allow_offhand": true,
+    "texture_size": 16,
+    "armor_type": "leggings",
+    "protection_value": 6
+   }
+  ],
+  "minecraft:netherite_boots": [
+   {
+    "name": "abismo_botas",
+    "display_name": "Botas del Abismo",
+    "custom_model_data": 7712,
+    "icon": "abismo_botas",
+    "allow_offhand": true,
+    "texture_size": 16,
+    "armor_type": "boots",
+    "protection_value": 3
+   }
+  ]
+ }
+}

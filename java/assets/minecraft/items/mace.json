@@ -1,0 +1,27 @@
+{
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "entries": [
+   {
+    "threshold": 7703,
+    "model": {
+     "type": "minecraft:model",
+     "model": "farcraft:item/martillo_trueno"
+    }
+   },
+   {
+    "threshold": 7703.5,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/mace"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/mace"
+  }
+ }
+}

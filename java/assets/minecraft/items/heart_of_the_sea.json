@@ -1,0 +1,27 @@
+{
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "entries": [
+   {
+    "threshold": 7707,
+    "model": {
+     "type": "minecraft:model",
+     "model": "farcraft:item/amuleto_dragon"
+    }
+   },
+   {
+    "threshold": 7707.5,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/heart_of_the_sea"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/heart_of_the_sea"
+  }
+ }
+}
