@@ -21,6 +21,6 @@ Todas las texturas son originales.
   modelo "Heavenly Mantle" de **@eanncrod**
   (https://blockbenchworkshop.com/model/eanncrod/heavenly-mantle),
   licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-  Cambios: solo se usa la capucha (grupo armorHead); convertida de GeckoLib a modelo de ítem de Java 1.21.4
+  Cambios: la capucha (grupo armorHead) se usa como casco 3D; las texturas del cuerpo, brazos, piernas y botas se reescalan a las capas planas de armadura (gecko2armor.py); convertida de GeckoLib a modelo de ítem de Java 1.21.4
   para llevar en la cabeza, escalada para caber en los límites del formato y con las rotaciones no admitidas
   redondeadas a múltiplos de 22,5°. Original en `fuentes/`.

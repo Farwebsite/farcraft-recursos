@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "farcraft:celestial"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "farcraft:celestial"
+   }
+  ]
+ }
+}

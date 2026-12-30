@@ -144,6 +144,12 @@ for base, lst in porbase.items():
     w(f'{J}/assets/minecraft/items/{base}.json', {'model': {
         'type': 'minecraft:range_dispatch', 'property': 'minecraft:custom_model_data', 'index': 0,
         'entries': ent, 'fallback': vanilla(base)}})
+# armadura Celestial (texturas sacadas de Heavenly Mantle con gecko2armor.py)
+w(f'{J}/assets/{NS}/equipment/celestial.json', {'layers': {
+    'humanoid': [{'texture': f'{NS}:celestial'}], 'humanoid_leggings': [{'texture': f'{NS}:celestial'}]}})
+for sub in ('humanoid', 'humanoid_leggings'):
+    os.makedirs(f'{J}/assets/{NS}/textures/entity/equipment/{sub}', exist_ok=True)
+    shutil.copy(f'm3d/equip/{sub}/celestial.png', f'{J}/assets/{NS}/textures/entity/equipment/{sub}/celestial.png')
 w(f'{J}/assets/{NS}/equipment/abismo.json', {'layers': {
     'humanoid': [{'texture': f'{NS}:abismo'}], 'humanoid_leggings': [{'texture': f'{NS}:abismo'}]}})
 for sub, im in (('humanoid', l1), ('humanoid_leggings', l2)):
