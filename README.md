@@ -7,3 +7,13 @@ Paquete de recursos del servidor Farcraft con los objetos especiales de la tiend
 - `herramientas/`: scripts que dibujan las texturas y montan los paquetes.
 
 Todas las texturas son originales.
+
+## Créditos
+
+- **Espada del Héroe Olvidado** (`java/assets/farcraft/models/item/espada_heroe.json`): modelo
+  "Sword of the Forgotten Hero" de **tinyslimestudio**
+  (https://blockbenchworkshop.com/model/tinyslimestudio/sword-of-the-forgotten-hero),
+  licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  Cambios: convertido de Blockbench a modelo de ítem de Java 1.21.4, escalado a 0,75 para caber en
+  los límites del formato, y las rotaciones no admitidas por Java redondeadas a múltiplos de 22,5°
+  (con giros de 90° aplicados al cubo). Original en `fuentes/`.

@@ -17,6 +17,20 @@
      "type": "minecraft:model",
      "model": "minecraft:item/diamond_sword"
     }
+   },
+   {
+    "threshold": 7713,
+    "model": {
+     "type": "minecraft:model",
+     "model": "farcraft:item/espada_heroe"
+    }
+   },
+   {
+    "threshold": 7713.5,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/diamond_sword"
+    }
    }
   ],
   "fallback": {

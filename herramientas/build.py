@@ -123,15 +123,27 @@ l1, l2 = armor_layers()
 # ---------- Java ----------
 w(f'{J}/pack.mcmeta', {'pack': {'pack_format': 46, 'description': '§cFarcraft §7- objetos especiales'}})
 Image.open('tex/abismo_pechera.png').resize((64, 64), Image.NEAREST).save(f'{J}/pack.png') if os.makedirs(J, exist_ok=True) is None else None
+# modelos 3D convertidos (bb2java.py -> m3d/): id, material base, cmd
+MODELOS_3D = [('espada_heroe', 'diamond_sword', 7713)]
+porbase = {}
 for (i, base, cmd, _, kind, _a) in ITEMS:
     os.makedirs(f'{J}/assets/{NS}/textures/item', exist_ok=True)
     shutil.copy(f'tex/{i}.png', f'{J}/assets/{NS}/textures/item/{i}.png')
     w(f'{J}/assets/{NS}/models/item/{i}.json', {'parent': f'minecraft:item/{kind}', 'textures': {'layer0': f'{NS}:item/{i}'}})
+    porbase.setdefault(base, []).append((cmd, i))
+for (i, base, cmd) in MODELOS_3D:
+    shutil.copy(f'm3d/textures/item/{i}.png', f'{J}/assets/{NS}/textures/item/{i}.png')
+    os.makedirs(f'{J}/assets/{NS}/models/item', exist_ok=True)
+    shutil.copy(f'm3d/models/item/{i}.json', f'{J}/assets/{NS}/models/item/{i}.json')
+    porbase.setdefault(base, []).append((cmd, i))
+for base, lst in porbase.items():
+    ent = []
+    for cmd, i in sorted(lst):
+        ent += [{'threshold': cmd, 'model': {'type': 'minecraft:model', 'model': f'{NS}:item/{i}'}},
+                {'threshold': cmd + 0.5, 'model': vanilla(base)}]
     w(f'{J}/assets/minecraft/items/{base}.json', {'model': {
         'type': 'minecraft:range_dispatch', 'property': 'minecraft:custom_model_data', 'index': 0,
-        'entries': [{'threshold': cmd, 'model': {'type': 'minecraft:model', 'model': f'{NS}:item/{i}'}},
-                    {'threshold': cmd + 0.5, 'model': vanilla(base)}],
-        'fallback': vanilla(base)}})
+        'entries': ent, 'fallback': vanilla(base)}})
 w(f'{J}/assets/{NS}/equipment/abismo.json', {'layers': {
     'humanoid': [{'texture': f'{NS}:abismo'}], 'humanoid_leggings': [{'texture': f'{NS}:abismo'}]}})
 for sub, im in (('humanoid', l1), ('humanoid_leggings', l2)):

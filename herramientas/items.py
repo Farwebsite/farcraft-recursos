@@ -109,11 +109,11 @@ for it in ITEMS:
     lore += ['§fÍtem obtenido en', '§atienda.farweb.es']
     y = f"name: {grad(nombre, ca, cb)}\nlore:\n" + ''.join(f"- '{l}'\n" for l in lore)
     y += f"material: {mat}\nunbreakable: true\nkeepDefaultAttributes: true\nignoreKeepDefaultAttributesFeature: false\n"
-    y += f"customModelData: {cmd}\nconfig_5: true\nconfig_update: true\ndisableStack: true\n"
+    y += (f"customModelData: {cmd}\n" if not slot else "") + "config_5: true\nconfig_update: true\ndisableStack: true\n"
+    if slot:
+        y += "armorTrim:\n  enableArmorTrim: true\n  trimMaterial: REDSTONE\n  pattern: RIB\n"
     y += 'enchantments:' + (''.join(f"\n  enchantment{k}:\n    enchantment: {e}\n    level: {l}" for k, (e, l) in enumerate(ench)) if ench else ' {}') + '\n'
     y += 'repairableFeatures:\n  enable: true\n  repairCost: 99999\n'
-    if slot:
-        y += f"equippableFeatures:\n  enable: true\n  slot: {slot}\n  enableSound: true\n  sound: ITEM.ARMOR.EQUIP_NETHERITE\n  model: farcraft:abismo\n  damageableOnHurt: false\n  dispensable: true\n  swappable: true\n  allowedEntities:\n  - PLAYER\n"
     y += 'activators:' + ('\n' + acts if acts else ' {}\n')
     open(f'out/ei/{i}.yml', 'w', encoding='utf-8').write(y)
 print('ok', len(ITEMS))
