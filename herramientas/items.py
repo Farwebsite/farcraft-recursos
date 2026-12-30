@@ -57,13 +57,13 @@ def smelt():
     return out
 
 
-AROUND = 'AROUND distance:8 displayMsgIfNoPlayer:false throughBlocks:true safeDistance:0 {minecraft:effect give %around_target% minecraft:strength 30 0}'
+AROUND = 'AROUND distance:8 displayMsgIfNoPlayer:false throughBlocks:true safeDistance:0 {fefecto %around_target% strength 30 0}'
 # id, material, cmd, nombre, colores, lore de efecto, encantamientos, activadores, extra
 ITEMS = [
     ('espada_escarcha', 'DIAMOND_SWORD', 7701, 'Espada de Escarcha', '#E8FBFF', '#4AA8D8',
      ['§bCongela: ralentiza a quien golpeas.'], [('Sharpness', 5), ('Unbreaking', 3)],
-     act(1, 'PLAYER_HIT_ENTITY', ent=['minecraft:effect give %entity_uuid% minecraft:slowness 3 1'])
-     + act(2, 'PLAYER_HIT_PLAYER', extra="    targetCommands:\n    - 'minecraft:effect give %target% minecraft:slowness 2 0'\n")),
+     act(1, 'PLAYER_HIT_ENTITY', ent=['fefecto %entity_uuid% slowness 3 1'])
+     + act(2, 'PLAYER_HIT_PLAYER', extra="    targetCommands:\n    - 'fefecto %target% slowness 2 0'\n")),
     ('hacha_jarl', 'NETHERITE_AXE', 7702, 'Hacha del Jarl', '#C9A24A', '#B23A2A',
      ['§6Golpe del Jarl: +3 de daño a criaturas.'], [('Sharpness', 5), ('Unbreaking', 3)],
      act(1, 'PLAYER_HIT_ENTITY', ent=['DAMAGE 3'])),
@@ -72,28 +72,28 @@ ITEMS = [
      smelt()),
     ('daga_sombria', 'IRON_SWORD', 7705, 'Daga Sombría', '#B9A7D9', '#6B4FA3',
      ['§5Agáchate para volverte invisible', '§55 segundos (cada minuto).'], [('Sharpness', 4), ('Unbreaking', 3)],
-     act(1, 'PLAYER_ENABLE_SNEAK', cmds=['minecraft:effect give %player% minecraft:invisibility 5 0 true'], cd=60)),
+     act(1, 'PLAYER_ENABLE_SNEAK', cmds=['fefecto %player% invisibility 5 0'], cd=60)),
     ('cuerno_guerra', 'GOAT_HORN', 7706, 'Cuerno de Guerra', '#E8DCC2', '#8A2A1F',
      ['§cClic derecho: fuerza 30 s para ti', '§cy los jugadores cercanos (cada 5 min).'], [],
-     act(1, 'PLAYER_RIGHT_CLICK', cmds=['minecraft:effect give %player% minecraft:strength 30 0', AROUND], cd=300)),
+     act(1, 'PLAYER_RIGHT_CLICK', cmds=['fefecto %player% strength 30 0', AROUND], cd=300)),
     ('amuleto_dragon', 'HEART_OF_THE_SEA', 7707, 'Amuleto del Dragón', '#FF5A3A', '#D8B24A',
      ['§cEn la mano izquierda: regeneración.'], [],
-     act(1, 'LOOP', cmds=['minecraft:effect give %player% minecraft:regeneration 30 0 true'], slots=(40,),
+     act(1, 'LOOP', cmds=['fefecto %player% regeneration 30 0'], slots=(40,),
          extra='    delay: 25\n    delayInTick: false\n')),
     ('escudo_runico', 'SHIELD', 7708, 'Escudo Rúnico', '#55E0FF', '#24425F',
      ['§bEn la mano izquierda: resistencia.'], [('Unbreaking', 3)],
-     act(1, 'LOOP', cmds=['minecraft:effect give %player% minecraft:resistance 30 0 true'], slots=(40,),
+     act(1, 'LOOP', cmds=['fefecto %player% resistance 30 0'], slots=(40,),
          extra='    delay: 25\n    delayInTick: false\n')),
     ('abismo_casco', 'NETHERITE_HELMET', 7709, 'Yelmo del Abismo', '#FF2A2A', '#6B1E2A',
      ['§cVisión nocturna mientras lo llevas.'], [('Protection', 4), ('Unbreaking', 3)],
-     act(1, 'PLAYER_EQUIP_THE_EI', cmds=['minecraft:effect give %player% minecraft:night_vision infinite 0 true'], slots=(39,))
-     + act(2, 'PLAYER_UNEQUIP_THE_EI', cmds=['minecraft:effect clear %player% minecraft:night_vision'], slots=(-1,))
-     + act(3, 'PLAYER_RESPAWN', cmds=['minecraft:effect give %player% minecraft:night_vision infinite 0 true'], slots=(39,)), 'HEAD'),
+     act(1, 'PLAYER_EQUIP_THE_EI', cmds=['fefecto %player% night_vision infinito 0'], slots=(39,))
+     + act(2, 'PLAYER_UNEQUIP_THE_EI', cmds=['fefecto %player% night_vision quitar'], slots=(-1,))
+     + act(3, 'PLAYER_RESPAWN', cmds=['fefecto %player% night_vision infinito 0'], slots=(39,)), 'HEAD'),
     ('abismo_pechera', 'NETHERITE_CHESTPLATE', 7710, 'Coraza del Abismo', '#FF2A2A', '#6B1E2A',
      ['§cResistente al fuego mientras la llevas.'], [('Protection', 4), ('Unbreaking', 3)],
-     act(1, 'PLAYER_EQUIP_THE_EI', cmds=['minecraft:effect give %player% minecraft:fire_resistance infinite 0 true'], slots=(38,))
-     + act(2, 'PLAYER_UNEQUIP_THE_EI', cmds=['minecraft:effect clear %player% minecraft:fire_resistance'], slots=(-1,))
-     + act(3, 'PLAYER_RESPAWN', cmds=['minecraft:effect give %player% minecraft:fire_resistance infinite 0 true'], slots=(38,)), 'CHEST'),
+     act(1, 'PLAYER_EQUIP_THE_EI', cmds=['fefecto %player% fire_resistance infinito 0'], slots=(38,))
+     + act(2, 'PLAYER_UNEQUIP_THE_EI', cmds=['fefecto %player% fire_resistance quitar'], slots=(-1,))
+     + act(3, 'PLAYER_RESPAWN', cmds=['fefecto %player% fire_resistance infinito 0'], slots=(38,)), 'CHEST'),
     ('abismo_grebas', 'NETHERITE_LEGGINGS', 7711, 'Grebas del Abismo', '#FF2A2A', '#6B1E2A',
      [], [('Protection', 4), ('Unbreaking', 3)], '', 'LEGS'),
     ('abismo_botas', 'NETHERITE_BOOTS', 7712, 'Botas del Abismo', '#FF2A2A', '#6B1E2A',
