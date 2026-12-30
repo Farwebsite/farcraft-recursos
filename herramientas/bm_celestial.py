@@ -59,9 +59,16 @@ def recorre(nodes):
         name = mg[n['uuid']]['name']
         if name in dest:
             tgt = find(S['outliner'], dest[name])
+            # los huesos del jugador (ph, pc, pra...) solo pintan la skin: la armadura va en un subgrupo propio
+            og = sg[tgt['uuid']]
+            wid = U(); wg = {'name': 'cel_' + name.lower(), 'uuid': wid, 'origin': list(og.get('origin', [0, 0, 0])),
+                             'rotation': [0, 0, 0], 'export': True, 'visibility': True}
+            S['groups'].append(wg); sg[wid] = wg
+            w = {'uuid': wid, 'isOpen': False, 'children': []}
+            tgt['children'].append(w)
             for c in n.get('children', []):
-                if isinstance(c, str): tgt['children'].append(copia_elem(me[c])); total += 1
-                else: tgt['children'].append(copia_grupo(c, 'cel_'))
+                if isinstance(c, str): w['children'].append(copia_elem(me[c])); total += 1
+                else: w['children'].append(copia_grupo(c, 'cel_'))
         else:
             recorre(n.get('children', []))  # los cubos de bipedX (cuerpo de muestra) se descartan
 recorre(M['outliner'])
