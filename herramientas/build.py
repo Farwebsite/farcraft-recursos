@@ -124,7 +124,7 @@ l1, l2 = armor_layers()
 w(f'{J}/pack.mcmeta', {'pack': {'pack_format': 46, 'description': '§cFarcraft §7- objetos especiales'}})
 Image.open('tex/abismo_pechera.png').resize((64, 64), Image.NEAREST).save(f'{J}/pack.png') if os.makedirs(J, exist_ok=True) is None else None
 # modelos 3D convertidos (bb2java.py -> m3d/): id, material base, cmd
-MODELOS_3D = [('espada_heroe', 'diamond_sword', 7713)]
+MODELOS_3D = [('espada_heroe', 'diamond_sword', 7713), ('capucha_celestial', 'netherite_helmet', 7714)]
 porbase = {}
 for (i, base, cmd, _, kind, _a) in ITEMS:
     os.makedirs(f'{J}/assets/{NS}/textures/item', exist_ok=True)
