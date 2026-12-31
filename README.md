@@ -32,3 +32,13 @@ Todas las texturas son originales.
   licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
   Cambios: la armadura se monta sobre un esqueleto de jugador para BetterModel, con las coordenadas de
   textura recortadas al tamaño de la imagen y una copia sin cabeza para la vista en primera persona.
+- **Espada de Midas, Espada Ígnea, Hacha Grimhew y Arco Nocturno** (`java/assets/farcraft/models/item/`
+  `espada_midas.json`, `espada_ignea.json`, `hacha_grimhew.json`, `arco_nocturno.json`): modelos
+  "Midas Sword" de **@wek0129ww** (https://blockbenchworkshop.com/model/wek0129ww/midas-sword),
+  "Igniss word" de **@elma_taburlas** (https://blockbenchworkshop.com/model/elma_taburlas/igniss-word),
+  "Grimhew Axe" (https://blockbenchworkshop.com/model/yair/grimhew-axe) y "Nightfall Bow"
+  (https://blockbenchworkshop.com/model/yair/nightfall-bow) de **@yair**,
+  licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  Cambios: convertidos de Blockbench a modelo de ítem de Java 1.21.4 (texturas animadas como tiras con
+  `.mcmeta`), rotaciones no admitidas redondeadas a múltiplos de 22,5° y posiciones en la mano que faltaban
+  completadas. Originales en `fuentes/`.
