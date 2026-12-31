@@ -24,3 +24,11 @@ Todas las texturas son originales.
   Cambios: la capucha (grupo armorHead) se usa como casco 3D; las texturas del cuerpo, brazos, piernas y botas se reescalan a las capas planas de armadura (gecko2armor.py); convertida de GeckoLib a modelo de ítem de Java 1.21.4
   para llevar en la cabeza, escalada para caber en los límites del formato y con las rotaciones no admitidas
   redondeadas a múltiplos de 22,5°. Original en `fuentes/`.
+- **Conjuntos Kintsugi, del Segador Custodio y del Juggernaut** (modelos de BetterModel unidos al paquete
+  en `assets/bettermodel/`): modelos "Kintsugi Armor"
+  (https://blockbenchworkshop.com/model/eanncrod/kintsugi-armor), "Warded Reaver Armor"
+  (https://blockbenchworkshop.com/model/eanncrod/warded-reaver-armor) y "Juggernaut"
+  (https://blockbenchworkshop.com/model/eanncrod/juggernaut) de **@eanncrod**,
+  licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  Cambios: la armadura se monta sobre un esqueleto de jugador para BetterModel, con las coordenadas de
+  textura recortadas al tamaño de la imagen y una copia sin cabeza para la vista en primera persona.
