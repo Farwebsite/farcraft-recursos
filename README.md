@@ -42,3 +42,7 @@ Todas las texturas son originales.
   Cambios: convertidos de Blockbench a modelo de ítem de Java 1.21.4 (texturas animadas como tiras con
   `.mcmeta`), rotaciones no admitidas redondeadas a múltiplos de 22,5° y posiciones en la mano que faltaban
   completadas. Originales en `fuentes/`.
+- **Pico Astral** (`java/assets/farcraft/models/item/pico_astral.json`, el Pico Mina Spawners): modelo
+  "Astral Pickaxe" de **@shipovskijkorp** (https://blockbenchworkshop.com/model/shipovskijkorp/astral-pickaxe),
+  licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  Cambios: convertido de Blockbench a modelo de ítem de Java 1.21.4. Original en `fuentes/`.
